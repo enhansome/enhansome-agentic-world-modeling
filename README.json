@@ -18,10 +18,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-10-29T05:39:42Z",
-                "open_issues": 98,
+                "open_issues": 99,
                 "owner": "facebookresearch",
                 "repo": "vjepa2",
-                "stars": 4932,
+                "stars": 4933,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:27:17.734Z"
@@ -42,7 +42,7 @@
                 "open_issues": 56,
                 "owner": "lucas-maes",
                 "repo": "le-wm",
-                "stars": 4674,
+                "stars": 4676,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:27:17.734Z"
@@ -63,7 +63,7 @@
                 "open_issues": 63,
                 "owner": "facebookresearch",
                 "repo": "jepa",
-                "stars": 4213,
+                "stars": 4214,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:27:17.734Z"
@@ -84,7 +84,7 @@
                 "open_issues": 90,
                 "owner": "danijar",
                 "repo": "dreamerv3",
-                "stars": 4029,
+                "stars": 4030,
                 "topics": [
                   "artificial-intelligence",
                   "general",
@@ -200,7 +200,7 @@
                 "open_issues": 8,
                 "owner": "alibaba-damo-academy",
                 "repo": "RynnVLA-002",
-                "stars": 1143,
+                "stars": 1144,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:27:17.734Z"
@@ -246,7 +246,7 @@
                 "open_issues": 19,
                 "owner": "facebookresearch",
                 "repo": "eb_jepa",
-                "stars": 818,
+                "stars": 819,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:27:17.734Z"
@@ -267,7 +267,7 @@
                 "open_issues": 14,
                 "owner": "gaoyuezhou",
                 "repo": "dino_wm",
-                "stars": 637,
+                "stars": 636,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:27:17.734Z"
@@ -403,7 +403,7 @@
                 "open_issues": 8,
                 "owner": "facebookresearch",
                 "repo": "jepa-wms",
-                "stars": 527,
+                "stars": 528,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:27:17.734Z"
@@ -579,6 +579,32 @@
             },
             {
               "node_type": "item",
+              "title": "JEPA-Anything: Learning Predictive Models across Different Worlds",
+              "description": "(arXiv, 2026)",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "JEPA-Anything: Learning Predictive Models across Different Worlds",
+                "homepage": "https://huggingface.co/collections/Gen-Verse/jepa-anything",
+                "id": 1356989562,
+                "language": "Python",
+                "license": "Apache-2.0",
+                "last_commit": "2026-09-18T03:32:29Z",
+                "open_issues": 1,
+                "owner": "Gen-Verse",
+                "repo": "JEPA-Anything",
+                "stars": 420,
+                "topics": [
+                  "ai4science",
+                  "biomedical",
+                  "jepa",
+                  "world-models"
+                ]
+              },
+              "first_seen": "2026-09-30T09:47:12.711Z"
+            },
+            {
+              "node_type": "item",
               "title": "Video Prediction Policy: A Generalist Robot Policy with Predictive Visual Representations",
               "description": "(ICML, 2024)",
               "children": [],
@@ -597,32 +623,6 @@
                 "topics": []
               },
               "first_seen": "2026-08-28T15:27:17.734Z"
-            },
-            {
-              "node_type": "item",
-              "title": "JEPA-Anything: Learning Predictive Models across Different Worlds",
-              "description": "(arXiv, 2026)",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "JEPA-Anything: Learning Predictive Models across Different Worlds",
-                "homepage": "https://huggingface.co/collections/Gen-Verse/jepa-anything",
-                "id": 1356989562,
-                "language": "Python",
-                "license": "Apache-2.0",
-                "last_commit": "2026-09-18T03:32:29Z",
-                "open_issues": 1,
-                "owner": "Gen-Verse",
-                "repo": "JEPA-Anything",
-                "stars": 418,
-                "topics": [
-                  "ai4science",
-                  "biomedical",
-                  "jepa",
-                  "world-models"
-                ]
-              },
-              "first_seen": "2026-09-30T09:47:12.711Z"
             },
             {
               "node_type": "item",
@@ -920,7 +920,7 @@
                 "open_issues": 4,
                 "owner": "NM512",
                 "repo": "r2dreamer",
-                "stars": 204,
+                "stars": 205,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:27:17.734Z"
@@ -1009,7 +1009,7 @@
                 "open_issues": 1,
                 "owner": "Sta8is",
                 "repo": "DINO-Foresight",
-                "stars": 182,
+                "stars": 183,
                 "topics": [
                   "autonomous-driving",
                   "future-prediction",
@@ -1055,7 +1055,7 @@
                 "open_issues": 2,
                 "owner": "SJTU-DENG-Lab",
                 "repo": "WLA",
-                "stars": 154,
+                "stars": 155,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:27:17.734Z"
@@ -1160,7 +1160,7 @@
                 "open_issues": 1,
                 "owner": "HadiZayer",
                 "repo": "masked-visual-actions",
-                "stars": 113,
+                "stars": 114,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:27:17.734Z"
@@ -1512,27 +1512,6 @@
             },
             {
               "node_type": "item",
-              "title": "UP-VLA: A Unified Understanding and Prediction Model for Embodied Agent",
-              "description": "(ICML, 2025)",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Official PyTorch implementation for ICML 2025 paper: UP-VLA.",
-                "homepage": null,
-                "id": 981423927,
-                "language": "Python",
-                "license": null,
-                "last_commit": "2026-01-20T08:46:42Z",
-                "open_issues": 4,
-                "owner": "CladernyJorn",
-                "repo": "UP-VLA",
-                "stars": 60,
-                "topics": []
-              },
-              "first_seen": "2026-08-28T15:27:17.734Z"
-            },
-            {
-              "node_type": "item",
               "title": "VFMF: World Modeling by Forecasting Vision Foundation Model Features",
               "description": "(arXiv, 2025)",
               "children": [],
@@ -1547,6 +1526,27 @@
                 "open_issues": 2,
                 "owner": "gboduljak",
                 "repo": "vfmf",
+                "stars": 61,
+                "topics": []
+              },
+              "first_seen": "2026-08-28T15:27:17.734Z"
+            },
+            {
+              "node_type": "item",
+              "title": "UP-VLA: A Unified Understanding and Prediction Model for Embodied Agent",
+              "description": "(ICML, 2025)",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Official PyTorch implementation for ICML 2025 paper: UP-VLA.",
+                "homepage": null,
+                "id": 981423927,
+                "language": "Python",
+                "license": null,
+                "last_commit": "2026-01-20T08:46:42Z",
+                "open_issues": 4,
+                "owner": "CladernyJorn",
+                "repo": "UP-VLA",
                 "stars": 60,
                 "topics": []
               },
@@ -2873,7 +2873,7 @@
                 "open_issues": 619,
                 "owner": "CompVis",
                 "repo": "stable-diffusion",
-                "stars": 73616,
+                "stars": 73617,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:27:17.734Z"
@@ -2894,7 +2894,7 @@
                 "open_issues": 305,
                 "owner": "facebookresearch",
                 "repo": "dinov2",
-                "stars": 13575,
+                "stars": 13576,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:27:17.734Z"
@@ -2965,7 +2965,7 @@
                 "open_issues": 90,
                 "owner": "danijar",
                 "repo": "dreamerv3",
-                "stars": 4029,
+                "stars": 4030,
                 "topics": [
                   "artificial-intelligence",
                   "general",
@@ -3044,7 +3044,7 @@
                 "open_issues": 17,
                 "owner": "openai",
                 "repo": "Video-Pre-Training",
-                "stars": 1764,
+                "stars": 1765,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:27:17.734Z"
@@ -3306,7 +3306,7 @@
                 "open_issues": 3,
                 "owner": "galilai-group",
                 "repo": "llm-jepa",
-                "stars": 363,
+                "stars": 364,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:27:17.734Z"
@@ -3753,7 +3753,7 @@
                 "open_issues": 360,
                 "owner": "google-deepmind",
                 "repo": "deepmind-research",
-                "stars": 15313,
+                "stars": 15314,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:27:17.734Z"
@@ -3795,7 +3795,7 @@
                 "open_issues": 26,
                 "owner": "google-deepmind",
                 "repo": "alphafold3",
-                "stars": 8817,
+                "stars": 8816,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:27:17.734Z"
@@ -3816,7 +3816,7 @@
                 "open_issues": 115,
                 "owner": "Biohub",
                 "repo": "esm-archive",
-                "stars": 4175,
+                "stars": 4174,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:27:17.734Z"
@@ -3858,7 +3858,7 @@
                 "open_issues": 1,
                 "owner": "Gen-Verse",
                 "repo": "JEPA-Anything",
-                "stars": 418,
+                "stars": 420,
                 "topics": [
                   "ai4science",
                   "biomedical",
@@ -3901,8 +3901,8 @@
                 "id": 485863026,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-24T08:33:56Z",
-                "open_issues": 0,
+                "last_commit": "2026-11-29T09:45:10Z",
+                "open_issues": 1,
                 "owner": "OHBA-analysis",
                 "repo": "osl-dynamics",
                 "stars": 97,
@@ -3988,11 +3988,11 @@
                 "id": 712225112,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T00:51:00Z",
-                "open_issues": 159,
+                "last_commit": "2026-11-28T23:33:38Z",
+                "open_issues": 162,
                 "owner": "Genesis-Embodied-AI",
                 "repo": "genesis-world",
-                "stars": 30331,
+                "stars": 30334,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:27:17.734Z"
@@ -4010,7 +4010,7 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2025-12-16T08:36:18Z",
-                "open_issues": 336,
+                "open_issues": 337,
                 "owner": "Stability-AI",
                 "repo": "generative-models",
                 "stars": 27349,
@@ -4030,11 +4030,11 @@
                 "id": 400501136,
                 "language": "C++",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T10:32:15Z",
-                "open_issues": 475,
+                "last_commit": "2026-11-28T14:36:33Z",
+                "open_issues": 474,
                 "owner": "google-deepmind",
                 "repo": "mujoco",
-                "stars": 18554,
+                "stars": 18579,
                 "topics": [
                   "mujoco",
                   "physics",
@@ -4059,7 +4059,7 @@
                 "open_issues": 499,
                 "owner": "lllyasviel",
                 "repo": "FramePack",
-                "stars": 17407,
+                "stars": 17406,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:27:17.734Z"
@@ -4080,7 +4080,7 @@
                 "open_issues": 360,
                 "owner": "google-deepmind",
                 "repo": "deepmind-research",
-                "stars": 15313,
+                "stars": 15314,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:27:17.734Z"
@@ -4101,7 +4101,7 @@
                 "open_issues": 14,
                 "owner": "NVIDIA",
                 "repo": "cosmos",
-                "stars": 12483,
+                "stars": 12488,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:27:17.734Z"
@@ -4122,7 +4122,7 @@
                 "open_issues": 14,
                 "owner": "NVIDIA",
                 "repo": "cosmos",
-                "stars": 12483,
+                "stars": 12488,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:27:17.734Z"
@@ -4140,10 +4140,10 @@
                 "language": "Python",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-28T08:12:22Z",
-                "open_issues": 406,
+                "open_issues": 422,
                 "owner": "isaac-sim",
                 "repo": "IsaacLab",
-                "stars": 8743,
+                "stars": 8746,
                 "topics": [
                   "isaac-sim",
                   "omniverse-kit-extension",
@@ -4198,7 +4198,7 @@
                 "open_issues": 42,
                 "owner": "Robbyant",
                 "repo": "lingbot-world",
-                "stars": 4596,
+                "stars": 4598,
                 "topics": [
                   "aigc",
                   "image-to-video",
@@ -4225,7 +4225,7 @@
                 "open_issues": 49,
                 "owner": "SandAI-org",
                 "repo": "MAGI-1",
-                "stars": 3832,
+                "stars": 3835,
                 "topics": [
                   "autoregressive",
                   "diffusion-models",
@@ -4250,7 +4250,7 @@
                 "open_issues": 172,
                 "owner": "mani-skill",
                 "repo": "ManiSkill",
-                "stars": 3557,
+                "stars": 3559,
                 "topics": [
                   "embodied-ai",
                   "reinforcement-learning",
@@ -4275,10 +4275,10 @@
                 "language": "Jupyter Notebook",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-28T10:31:16Z",
-                "open_issues": 119,
+                "open_issues": 120,
                 "owner": "google",
                 "repo": "brax",
-                "stars": 3268,
+                "stars": 3271,
                 "topics": [
                   "jax",
                   "physics-simulation",
@@ -4356,7 +4356,7 @@
                 "open_issues": 17,
                 "owner": "Tencent-Hunyuan",
                 "repo": "HY-World-2.0",
-                "stars": 2917,
+                "stars": 2920,
                 "topics": [
                   "3d",
                   "ai",
@@ -4508,7 +4508,7 @@
                 "open_issues": 8,
                 "owner": "jd-opensource",
                 "repo": "JoyAI-Echo",
-                "stars": 2073,
+                "stars": 2072,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:27:17.734Z"
@@ -4529,7 +4529,7 @@
                 "open_issues": 8,
                 "owner": "jd-opensource",
                 "repo": "JoyAI-Echo",
-                "stars": 2073,
+                "stars": 2072,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:27:17.734Z"
@@ -4567,11 +4567,11 @@
                 "id": 799171422,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-18T19:49:21Z",
-                "open_issues": 71,
+                "last_commit": "2026-11-28T21:22:08Z",
+                "open_issues": 69,
                 "owner": "robocasa",
                 "repo": "robocasa",
-                "stars": 1894,
+                "stars": 1893,
                 "topics": [
                   "humanoid-robot",
                   "physics-simulation",
@@ -4597,7 +4597,7 @@
                 "open_issues": 75,
                 "owner": "Vchitect",
                 "repo": "VBench",
-                "stars": 1859,
+                "stars": 1861,
                 "topics": [
                   "aigc",
                   "benchmark",
@@ -4799,7 +4799,7 @@
                 "open_issues": 29,
                 "owner": "Sage-PhysicalAI",
                 "repo": "InternUtopia",
-                "stars": 1312,
+                "stars": 1311,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:27:17.734Z"
@@ -4895,7 +4895,7 @@
                 "open_issues": 8,
                 "owner": "alibaba-damo-academy",
                 "repo": "RynnVLA-002",
-                "stars": 1143,
+                "stars": 1144,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:27:17.734Z"
@@ -4937,7 +4937,7 @@
                 "open_issues": 6,
                 "owner": "inspatio",
                 "repo": "inspatio-world",
-                "stars": 1045,
+                "stars": 1046,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:27:17.734Z"
@@ -4958,7 +4958,7 @@
                 "open_issues": 36,
                 "owner": "thu-ml",
                 "repo": "Causal-Forcing",
-                "stars": 1037,
+                "stars": 1038,
                 "topics": [
                   "auto-regressive-diffusion-model",
                   "autoregressive-models",
@@ -4997,7 +4997,7 @@
                 "open_issues": 0,
                 "owner": "AlayaLab",
                 "repo": "Evoke",
-                "stars": 1022,
+                "stars": 1027,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:27:17.734Z"
@@ -5110,7 +5110,7 @@
                 "open_issues": 89,
                 "owner": "haosulab",
                 "repo": "SAPIEN",
-                "stars": 876,
+                "stars": 877,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:27:17.734Z"
@@ -5167,7 +5167,7 @@
                 "open_issues": 24,
                 "owner": "nvidia-cosmos",
                 "repo": "cosmos-transfer1",
-                "stars": 829,
+                "stars": 828,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:27:17.734Z"
@@ -5196,6 +5196,48 @@
                   "vla",
                   "world-model"
                 ]
+              },
+              "first_seen": "2026-08-28T15:27:17.734Z"
+            },
+            {
+              "node_type": "item",
+              "title": "AlayaWorld: Interactive Long-Horizon World Modeling - Full Technical Report (v1.1)",
+              "description": "(arXiv, 2026)",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Full-stack open-source interactive long-horizon world model.",
+                "homepage": null,
+                "id": 1292611271,
+                "language": "Python",
+                "license": "NOASSERTION",
+                "last_commit": "2026-10-28T10:21:11Z",
+                "open_issues": 1,
+                "owner": "AlayaLab",
+                "repo": "AlayaWorld",
+                "stars": 811,
+                "topics": []
+              },
+              "first_seen": "2026-08-28T15:27:17.734Z"
+            },
+            {
+              "node_type": "item",
+              "title": "AlayaWorld: Interactive Long-Horizon World Modeling -- Full Technical Report",
+              "description": "(arXiv, 2026)",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Full-stack open-source interactive long-horizon world model.",
+                "homepage": null,
+                "id": 1292611271,
+                "language": "Python",
+                "license": "NOASSERTION",
+                "last_commit": "2026-10-28T10:21:11Z",
+                "open_issues": 1,
+                "owner": "AlayaLab",
+                "repo": "AlayaWorld",
+                "stars": 811,
+                "topics": []
               },
               "first_seen": "2026-08-28T15:27:17.734Z"
             },
@@ -5232,48 +5274,6 @@
             },
             {
               "node_type": "item",
-              "title": "AlayaWorld: Interactive Long-Horizon World Modeling - Full Technical Report (v1.1)",
-              "description": "(arXiv, 2026)",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Full-stack open-source interactive long-horizon world model.",
-                "homepage": null,
-                "id": 1292611271,
-                "language": "Python",
-                "license": "NOASSERTION",
-                "last_commit": "2026-10-28T10:21:11Z",
-                "open_issues": 1,
-                "owner": "AlayaLab",
-                "repo": "AlayaWorld",
-                "stars": 809,
-                "topics": []
-              },
-              "first_seen": "2026-08-28T15:27:17.734Z"
-            },
-            {
-              "node_type": "item",
-              "title": "AlayaWorld: Interactive Long-Horizon World Modeling -- Full Technical Report",
-              "description": "(arXiv, 2026)",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Full-stack open-source interactive long-horizon world model.",
-                "homepage": null,
-                "id": 1292611271,
-                "language": "Python",
-                "license": "NOASSERTION",
-                "last_commit": "2026-10-28T10:21:11Z",
-                "open_issues": 1,
-                "owner": "AlayaLab",
-                "repo": "AlayaWorld",
-                "stars": 809,
-                "topics": []
-              },
-              "first_seen": "2026-08-28T15:27:17.734Z"
-            },
-            {
-              "node_type": "item",
               "title": "DreamX-World 1.0: A General-Purpose Interactive World Model",
               "description": "(arXiv, 2026)",
               "children": [],
@@ -5288,7 +5288,7 @@
                 "open_issues": 5,
                 "owner": "AMAP-ML",
                 "repo": "DreamX-World",
-                "stars": 789,
+                "stars": 790,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:27:17.734Z"
@@ -5569,7 +5569,7 @@
                 "open_issues": 17,
                 "owner": "Robert-gyj",
                 "repo": "Ctrl-World",
-                "stars": 588,
+                "stars": 587,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:27:17.734Z"
@@ -5590,7 +5590,7 @@
                 "open_issues": 7,
                 "owner": "NVlabs",
                 "repo": "PointWorld",
-                "stars": 579,
+                "stars": 578,
                 "topics": [
                   "robot-manipulation",
                   "spatial-intelligence",
@@ -5707,7 +5707,7 @@
                 "open_issues": 7,
                 "owner": "world-grow",
                 "repo": "WorldGrow",
-                "stars": 501,
+                "stars": 502,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:27:17.734Z"
@@ -6040,7 +6040,7 @@
                 "open_issues": 10,
                 "owner": "amap-cvlab",
                 "repo": "ABot-PhysWorld",
-                "stars": 374,
+                "stars": 375,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:27:17.734Z"
@@ -6623,7 +6623,7 @@
                 "open_issues": 6,
                 "owner": "YvanYin",
                 "repo": "DrivingWorld",
-                "stars": 246,
+                "stars": 247,
                 "topics": [
                   "autonomous-driving",
                   "driving-world-model",
@@ -6669,8 +6669,8 @@
                 "id": 1082733610,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T11:37:15Z",
-                "open_issues": 80,
+                "last_commit": "2026-11-29T11:43:58Z",
+                "open_issues": 82,
                 "owner": "DexForce",
                 "repo": "EmbodiChain",
                 "stars": 244,
@@ -7000,7 +7000,7 @@
                 "open_issues": 7,
                 "owner": "OpenDriveLab",
                 "repo": "ReSim",
-                "stars": 193,
+                "stars": 194,
                 "topics": [
                   "autonomous-driving",
                   "diffusion-models",
@@ -7027,7 +7027,7 @@
                 "open_issues": 2,
                 "owner": "lzzzzzm",
                 "repo": "II-World",
-                "stars": 190,
+                "stars": 191,
                 "topics": [
                   "autonomous-driving",
                   "occupancy",
@@ -8707,6 +8707,27 @@
             },
             {
               "node_type": "item",
+              "title": "DreamX-Phi 1.0: Action-Conditioned Video World Model for Robotic Manipulation",
+              "description": "(arXiv, 2026)",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "DreamX-Phi 1.0: Action-Conditioned Video World Model for Robotic Manipulation",
+                "homepage": null,
+                "id": 1333164825,
+                "language": null,
+                "license": "MIT",
+                "last_commit": "2026-09-07T13:02:14Z",
+                "open_issues": 2,
+                "owner": "AMAP-ML",
+                "repo": "DreamX-Phi",
+                "stars": 68,
+                "topics": []
+              },
+              "first_seen": "2026-08-28T15:27:17.734Z"
+            },
+            {
+              "node_type": "item",
               "title": "MagicWorld: Towards Long-Horizon Stability for Interactive Video World Exploration",
               "description": "(arXiv, 2025)",
               "children": [],
@@ -8735,27 +8756,6 @@
                   "world-exploration",
                   "world-models"
                 ]
-              },
-              "first_seen": "2026-08-28T15:27:17.734Z"
-            },
-            {
-              "node_type": "item",
-              "title": "DreamX-Phi 1.0: Action-Conditioned Video World Model for Robotic Manipulation",
-              "description": "(arXiv, 2026)",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "DreamX-Phi 1.0: Action-Conditioned Video World Model for Robotic Manipulation",
-                "homepage": null,
-                "id": 1333164825,
-                "language": null,
-                "license": "MIT",
-                "last_commit": "2026-09-07T13:02:14Z",
-                "open_issues": 2,
-                "owner": "AMAP-ML",
-                "repo": "DreamX-Phi",
-                "stars": 67,
-                "topics": []
               },
               "first_seen": "2026-08-28T15:27:17.734Z"
             },
@@ -8796,7 +8796,7 @@
                 "open_issues": 2,
                 "owner": "RobbinW",
                 "repo": "EVA",
-                "stars": 65,
+                "stars": 66,
                 "topics": [
                   "embodied-ai",
                   "video-generation",
@@ -9804,6 +9804,37 @@
             },
             {
               "node_type": "item",
+              "title": "HaM-World: Soft-Hamiltonian World Models with Selective Memory for Planning",
+              "description": "(arXiv, 2026)",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Official GitHub repository for the NeurIPS 2026 paper HaM-World: Soft-Hamiltonian World Models with Selective Memory for Planning.",
+                "homepage": null,
+                "id": 1228252348,
+                "language": "Python",
+                "license": null,
+                "last_commit": "2026-11-26T06:55:25Z",
+                "open_issues": 1,
+                "owner": "HaoyunT",
+                "repo": "HaM_World",
+                "stars": 33,
+                "topics": [
+                  "dreamerv3",
+                  "hamiltonian",
+                  "latent-dynamics",
+                  "long-horizon-planning",
+                  "model-based-reinforcement-learning",
+                  "neurips-2026",
+                  "reinforcement-learning",
+                  "selective-memory",
+                  "world-model"
+                ]
+              },
+              "first_seen": "2026-08-28T15:27:17.734Z"
+            },
+            {
+              "node_type": "item",
               "title": "Sensorimotor World Models: Perception for Action via Inverse Dynamics",
               "description": "(arXiv, 2026)",
               "children": [],
@@ -9818,7 +9849,7 @@
                 "open_issues": 2,
                 "owner": "petr-ivashkov",
                 "repo": "sensorimotor-world-model",
-                "stars": 32,
+                "stars": 33,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:27:17.734Z"
@@ -9965,58 +9996,6 @@
             },
             {
               "node_type": "item",
-              "title": "HaM-World: Soft-Hamiltonian World Models with Selective Memory for Planning",
-              "description": "(arXiv, 2026)",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Official GitHub repository for the NeurIPS 2026 paper HaM-World: Soft-Hamiltonian World Models with Selective Memory for Planning.",
-                "homepage": null,
-                "id": 1228252348,
-                "language": "Python",
-                "license": null,
-                "last_commit": "2026-11-26T06:55:25Z",
-                "open_issues": 1,
-                "owner": "HaoyunT",
-                "repo": "HaM_World",
-                "stars": 27,
-                "topics": [
-                  "dreamerv3",
-                  "hamiltonian",
-                  "latent-dynamics",
-                  "long-horizon-planning",
-                  "model-based-reinforcement-learning",
-                  "neurips-2026",
-                  "reinforcement-learning",
-                  "selective-memory",
-                  "world-model"
-                ]
-              },
-              "first_seen": "2026-08-28T15:27:17.734Z"
-            },
-            {
-              "node_type": "item",
-              "title": "RoboScape: Physics-informed Embodied World Model",
-              "description": "(arXiv, 2025)",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": null,
-                "homepage": null,
-                "id": 1010505267,
-                "language": null,
-                "license": null,
-                "last_commit": "2025-06-29T08:02:24Z",
-                "open_issues": 3,
-                "owner": "tsinghua-fib-lab",
-                "repo": "RoboScape",
-                "stars": 27,
-                "topics": []
-              },
-              "first_seen": "2026-08-28T15:27:17.734Z"
-            },
-            {
-              "node_type": "item",
               "title": "WorldCache: Content-Aware Caching for Accelerated Video World Models",
               "description": "(arXiv, 2026)",
               "children": [],
@@ -10031,7 +10010,7 @@
                 "open_issues": 2,
                 "owner": "umair1221",
                 "repo": "WorldCache",
-                "stars": 27,
+                "stars": 28,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:27:17.734Z"
@@ -10052,7 +10031,28 @@
                 "open_issues": 1,
                 "owner": "rai-opensource",
                 "repo": "NovaFlow",
-                "stars": 26,
+                "stars": 27,
+                "topics": []
+              },
+              "first_seen": "2026-08-28T15:27:17.734Z"
+            },
+            {
+              "node_type": "item",
+              "title": "RoboScape: Physics-informed Embodied World Model",
+              "description": "(arXiv, 2025)",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": null,
+                "homepage": null,
+                "id": 1010505267,
+                "language": null,
+                "license": null,
+                "last_commit": "2025-06-29T08:02:24Z",
+                "open_issues": 3,
+                "owner": "tsinghua-fib-lab",
+                "repo": "RoboScape",
+                "stars": 27,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:27:17.734Z"
@@ -11036,7 +11036,7 @@
                 "open_issues": 168,
                 "owner": "FoundationAgents",
                 "repo": "MetaGPT",
-                "stars": 71511,
+                "stars": 71513,
                 "topics": [
                   "agent",
                   "gpt",
@@ -11063,7 +11063,7 @@
                 "open_issues": 148,
                 "owner": "joonspk-research",
                 "repo": "generative_agents",
-                "stars": 22433,
+                "stars": 22435,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:27:17.734Z"
@@ -11084,7 +11084,7 @@
                 "open_issues": 186,
                 "owner": "SWE-agent",
                 "repo": "SWE-agent",
-                "stars": 20886,
+                "stars": 20889,
                 "topics": [
                   "agent",
                   "agent-based-model",
@@ -11136,7 +11136,7 @@
                 "open_issues": 59,
                 "owner": "LargeWorldModel",
                 "repo": "LWM",
-                "stars": 7418,
+                "stars": 7419,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:27:17.734Z"
@@ -11183,7 +11183,7 @@
                 "open_issues": 42,
                 "owner": "Robbyant",
                 "repo": "lingbot-world",
-                "stars": 4596,
+                "stars": 4598,
                 "topics": [
                   "aigc",
                   "image-to-video",
@@ -11231,7 +11231,7 @@
                 "open_issues": 47,
                 "owner": "SkyworkAI",
                 "repo": "Matrix-Game",
-                "stars": 2999,
+                "stars": 3004,
                 "topics": [
                   "genie",
                   "interactive-video",
@@ -11292,7 +11292,7 @@
                 "open_issues": 1,
                 "owner": "NVlabs",
                 "repo": "LongLive",
-                "stars": 2935,
+                "stars": 2942,
                 "topics": [
                   "agent",
                   "infra",
@@ -11324,7 +11324,7 @@
                 "open_issues": 31,
                 "owner": "mll-lab-nu",
                 "repo": "RAGEN",
-                "stars": 2855,
+                "stars": 2853,
                 "topics": [
                   "agent-rl",
                   "agentic-ai",
@@ -11352,7 +11352,7 @@
                 "open_issues": 0,
                 "owner": "amap-cvlab",
                 "repo": "ABot-World",
-                "stars": 2489,
+                "stars": 2569,
                 "topics": [
                   "abot-world",
                   "worldmodel"
@@ -11397,7 +11397,7 @@
                 "open_issues": 8,
                 "owner": "jd-opensource",
                 "repo": "JoyAI-Echo",
-                "stars": 2073,
+                "stars": 2072,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:27:17.734Z"
@@ -11418,7 +11418,7 @@
                 "open_issues": 8,
                 "owner": "jd-opensource",
                 "repo": "JoyAI-Echo",
-                "stars": 2073,
+                "stars": 2072,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:27:17.734Z"
@@ -11513,10 +11513,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-07-20T11:52:07Z",
-                "open_issues": 6,
+                "open_issues": 5,
                 "owner": "QwenLM",
                 "repo": "Qwen-AgentWorld",
-                "stars": 1048,
+                "stars": 1049,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:27:17.734Z"
@@ -11558,7 +11558,7 @@
                 "open_issues": 1,
                 "owner": "AlayaLab",
                 "repo": "AlayaWorld",
-                "stars": 809,
+                "stars": 811,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:27:17.734Z"
@@ -11579,7 +11579,7 @@
                 "open_issues": 5,
                 "owner": "AMAP-ML",
                 "repo": "DreamX-World",
-                "stars": 789,
+                "stars": 790,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:27:17.734Z"
@@ -11621,7 +11621,7 @@
                 "open_issues": 19,
                 "owner": "princeton-nlp",
                 "repo": "WebShop",
-                "stars": 618,
+                "stars": 619,
                 "topics": [
                   "decision-making",
                   "language",
@@ -11670,7 +11670,7 @@
                 "id": 942934124,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-28T10:26:33Z",
+                "last_commit": "2026-11-29T07:14:15Z",
                 "open_issues": 9,
                 "owner": "mll-lab-nu",
                 "repo": "VAGEN",
@@ -11886,7 +11886,7 @@
                 "open_issues": 6,
                 "owner": "AMAP-ML",
                 "repo": "Code2World",
-                "stars": 316,
+                "stars": 317,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:27:17.734Z"
@@ -12851,10 +12851,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-06T07:37:13Z",
-                "open_issues": 140,
+                "open_issues": 141,
                 "owner": "OpenBMB",
                 "repo": "ChatDev",
-                "stars": 34895,
+                "stars": 34902,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:27:17.734Z"
@@ -12875,7 +12875,7 @@
                 "open_issues": 148,
                 "owner": "joonspk-research",
                 "repo": "generative_agents",
-                "stars": 22433,
+                "stars": 22435,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:27:17.734Z"
@@ -12896,7 +12896,7 @@
                 "open_issues": 58,
                 "owner": "camel-ai",
                 "repo": "oasis",
-                "stars": 5471,
+                "stars": 5474,
                 "topics": [
                   "agent-based-framework",
                   "agent-based-simulation",
@@ -13014,7 +13014,7 @@
                 "open_issues": 29,
                 "owner": "Sage-PhysicalAI",
                 "repo": "InternUtopia",
-                "stars": 1312,
+                "stars": 1311,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:27:17.734Z"
@@ -13032,7 +13032,7 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-10-13T14:53:50Z",
-                "open_issues": 128,
+                "open_issues": 160,
                 "owner": "google-deepmind",
                 "repo": "meltingpot",
                 "stars": 915,
@@ -13156,7 +13156,7 @@
                 "open_issues": 11,
                 "owner": "LaMP-Benchmark",
                 "repo": "LaMP",
-                "stars": 212,
+                "stars": 213,
                 "topics": [
                   "deep-learning",
                   "information-retrieval",
@@ -13724,7 +13724,7 @@
                 "open_issues": 125,
                 "owner": "SakanaAI",
                 "repo": "AI-Scientist",
-                "stars": 15055,
+                "stars": 15058,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:27:17.734Z"
@@ -13745,7 +13745,7 @@
                 "open_issues": 82,
                 "owner": "google-deepmind",
                 "repo": "weathernext",
-                "stars": 7764,
+                "stars": 7765,
                 "topics": [
                   "weather",
                   "weather-forecast"
@@ -13769,7 +13769,7 @@
                 "open_issues": 61,
                 "owner": "neuraloperator",
                 "repo": "neuraloperator",
-                "stars": 4005,
+                "stars": 4004,
                 "topics": [
                   "fno",
                   "fourier-neural-operator",
@@ -14183,7 +14183,7 @@
                 "open_issues": 3,
                 "owner": "DAXIAORobotics",
                 "repo": "kairos",
-                "stars": 3284,
+                "stars": 3288,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:27:17.734Z"
@@ -14345,7 +14345,7 @@
                 "open_issues": 10,
                 "owner": "Robbyant",
                 "repo": "lingbot-world-v2",
-                "stars": 1941,
+                "stars": 1946,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:27:17.734Z"
@@ -14366,7 +14366,7 @@
                 "open_issues": 10,
                 "owner": "google-deepmind",
                 "repo": "funsearch",
-                "stars": 1158,
+                "stars": 1160,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:27:17.734Z"
@@ -14413,7 +14413,7 @@
                 "open_issues": 7,
                 "owner": "google-deepmind",
                 "repo": "alphaevolve_results",
-                "stars": 306,
+                "stars": 307,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:27:17.734Z"
@@ -14596,7 +14596,7 @@
                 "open_issues": 38,
                 "owner": "tsinghua-fib-lab",
                 "repo": "AgentSociety",
-                "stars": 1422,
+                "stars": 1424,
                 "topics": [
                   "agent",
                   "agent-based-modeling",
@@ -14677,7 +14677,7 @@
                 "open_issues": 80,
                 "owner": "SakanaAI",
                 "repo": "AI-Scientist-v2",
-                "stars": 7564,
+                "stars": 7568,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:27:17.734Z"
@@ -14723,7 +14723,7 @@
                 "open_issues": 7,
                 "owner": "google-deepmind",
                 "repo": "alphaevolve_results",
-                "stars": 306,
+                "stars": 307,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:27:17.734Z"
@@ -14744,7 +14744,7 @@
                 "open_issues": 1,
                 "owner": "GENTEL-lab",
                 "repo": "OriGene",
-                "stars": 236,
+                "stars": 235,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:27:17.734Z"
@@ -15008,7 +15008,7 @@
                 "open_issues": 390,
                 "owner": "facebookresearch",
                 "repo": "habitat-lab",
-                "stars": 3195,
+                "stars": 3196,
                 "topics": [
                   "ai",
                   "computer-vision",
@@ -15061,7 +15061,7 @@
                 "open_issues": 58,
                 "owner": "galilai-group",
                 "repo": "stable-worldmodel",
-                "stars": 2323,
+                "stars": 2327,
                 "topics": [
                   "deep-learning",
                   "jepa",
@@ -15131,11 +15131,11 @@
                 "id": 439439857,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-28T04:20:19Z",
+                "last_commit": "2026-11-29T04:55:22Z",
                 "open_issues": 315,
                 "owner": "StanfordVL",
                 "repo": "BEHAVIOR-1K",
-                "stars": 1812,
+                "stars": 1813,
                 "topics": [
                   "benchmark",
                   "embodied-ai",
@@ -15182,7 +15182,7 @@
                 "open_issues": 52,
                 "owner": "autonomousvision",
                 "repo": "navsim",
-                "stars": 1148,
+                "stars": 1149,
                 "topics": [
                   "autonomous-driving",
                   "planning",
@@ -15264,7 +15264,7 @@
                 "open_issues": 4,
                 "owner": "google-deepmind",
                 "repo": "physics-IQ-benchmark",
-                "stars": 394,
+                "stars": 395,
                 "topics": [
                   "benchmark",
                   "generative-models",
@@ -15365,8 +15365,8 @@
                 "id": 1246588489,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-05T11:16:32Z",
-                "open_issues": 2,
+                "last_commit": "2026-11-29T04:43:26Z",
+                "open_issues": 0,
                 "owner": "meituan-longcat",
                 "repo": "WBench",
                 "stars": 267,
@@ -15602,7 +15602,7 @@
                 "open_issues": 13,
                 "owner": "naokiyokoyama",
                 "repo": "ovon",
-                "stars": 152,
+                "stars": 153,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:27:17.734Z"
@@ -15672,6 +15672,27 @@
             },
             {
               "node_type": "item",
+              "title": "Omni-WorldBench: Towards a Comprehensive Interaction-Centric Evaluation for World Models",
+              "description": "(arXiv, 2026)",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "A comprehensive benchmark specifically designed to evaluate the interactive response capabilities of world models in 4D settings.",
+                "homepage": null,
+                "id": 1189559177,
+                "language": null,
+                "license": null,
+                "last_commit": "2026-03-24T13:09:02Z",
+                "open_issues": 1,
+                "owner": "AMAP-ML",
+                "repo": "Omni-WorldBench",
+                "stars": 109,
+                "topics": []
+              },
+              "first_seen": "2026-08-28T15:27:17.734Z"
+            },
+            {
+              "node_type": "item",
               "title": "PAI-Bench: A Comprehensive Benchmark For Physical AI",
               "description": "(arXiv, 2025)",
               "children": [],
@@ -15692,27 +15713,6 @@
                   "physical-ai",
                   "world-model"
                 ]
-              },
-              "first_seen": "2026-08-28T15:27:17.734Z"
-            },
-            {
-              "node_type": "item",
-              "title": "Omni-WorldBench: Towards a Comprehensive Interaction-Centric Evaluation for World Models",
-              "description": "(arXiv, 2026)",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "A comprehensive benchmark specifically designed to evaluate the interactive response capabilities of world models in 4D settings.",
-                "homepage": null,
-                "id": 1189559177,
-                "language": null,
-                "license": null,
-                "last_commit": "2026-03-24T13:09:02Z",
-                "open_issues": 1,
-                "owner": "AMAP-ML",
-                "repo": "Omni-WorldBench",
-                "stars": 108,
-                "topics": []
               },
               "first_seen": "2026-08-28T15:27:17.734Z"
             },
@@ -16238,7 +16238,7 @@
                 "open_issues": 100,
                 "owner": "TencentQQGYLab",
                 "repo": "AppAgent",
-                "stars": 6927,
+                "stars": 6928,
                 "topics": [
                   "agent",
                   "chatgpt",
@@ -16266,7 +16266,7 @@
                 "open_issues": 79,
                 "owner": "SWE-bench",
                 "repo": "SWE-bench",
-                "stars": 6261,
+                "stars": 6263,
                 "topics": [
                   "benchmark",
                   "language-model",
@@ -16291,7 +16291,7 @@
                 "open_issues": 81,
                 "owner": "THUDM",
                 "repo": "AgentBench",
-                "stars": 3834,
+                "stars": 3836,
                 "topics": [
                   "chatgpt",
                   "gpt-4",
@@ -16313,8 +16313,8 @@
                 "id": 705433049,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-23T01:33:08Z",
-                "open_issues": 179,
+                "last_commit": "2026-11-29T02:03:36Z",
+                "open_issues": 177,
                 "owner": "xlang-ai",
                 "repo": "OSWorld",
                 "stars": 3279,
@@ -16353,7 +16353,7 @@
                 "open_issues": 58,
                 "owner": "galilai-group",
                 "repo": "stable-worldmodel",
-                "stars": 2323,
+                "stars": 2327,
                 "topics": [
                   "deep-learning",
                   "jepa",
@@ -16401,7 +16401,7 @@
                 "open_issues": 107,
                 "owner": "web-arena-x",
                 "repo": "webarena",
-                "stars": 1647,
+                "stars": 1648,
                 "topics": [
                   "agent",
                   "nlp"
@@ -16468,7 +16468,7 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-10T22:25:42Z",
-                "open_issues": 60,
+                "open_issues": 62,
                 "owner": "google-research",
                 "repo": "android_world",
                 "stars": 1031,
@@ -16645,8 +16645,8 @@
                 "id": 1246588489,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-05T11:16:32Z",
-                "open_issues": 2,
+                "last_commit": "2026-11-29T04:43:26Z",
+                "open_issues": 0,
                 "owner": "meituan-longcat",
                 "repo": "WBench",
                 "stars": 267,
@@ -17032,7 +17032,7 @@
                 "open_issues": 390,
                 "owner": "facebookresearch",
                 "repo": "habitat-lab",
-                "stars": 3195,
+                "stars": 3196,
                 "topics": [
                   "ai",
                   "computer-vision",
@@ -17222,7 +17222,7 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2024-12-19T17:47:04Z",
-                "open_issues": 15,
+                "open_issues": 14,
                 "owner": "ur-whitelab",
                 "repo": "chemcrow-public",
                 "stars": 971,
@@ -17580,7 +17580,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T11:54:56.962Z",
+    "last_updated": "2026-11-29T12:04:49.061Z",
     "original_repository_info": {
       "archived": false,
       "description": "Agentic World Modeling: Foundations, Capabilities, Laws, and Beyond",
@@ -17592,7 +17592,7 @@
       "open_issues": 4,
       "owner": "matrix-agent",
       "repo": "awesome-agentic-world-modeling",
-      "stars": 340,
+      "stars": 341,
       "topics": [
         "agentic-ai",
         "agents",
